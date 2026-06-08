@@ -23,6 +23,39 @@ export const AuthProvider = ({ children }) => {
       setIsLoadingPublicSettings(true);
       setAuthError(null);
       
+      if (base44.isMock) {
+        setAppPublicSettings({
+          id: 'mock-app',
+          public_settings: {
+            auth_required: false
+          }
+        });
+        
+        try {
+          const currentUser = await base44.auth.me();
+          if (currentUser) {
+            setUser(currentUser);
+            setIsAuthenticated(true);
+          } else {
+            setIsAuthenticated(false);
+            setAuthError({
+              type: 'auth_required',
+              message: 'Authentication required'
+            });
+          }
+        } catch (err) {
+          setIsAuthenticated(false);
+          setAuthError({
+            type: 'auth_required',
+            message: 'Authentication required'
+          });
+        }
+        setIsLoadingAuth(false);
+        setAuthChecked(true);
+        setIsLoadingPublicSettings(false);
+        return;
+      }
+      
       // First, check app public settings (with token if available)
       // This will tell us if auth is required, user not registered, etc.
       const appClient = createAxiosClient({

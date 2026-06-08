@@ -40,12 +40,12 @@ export default function AppLayout() {
       {/* Top bar */}
       <header className="sticky top-0 z-40 bg-card/80 backdrop-blur-lg border-b border-border px-4 py-3">
         <div className="max-w-2xl mx-auto flex items-center justify-between">
-          <button onClick={() => setShowAbout(true)} className="flex items-center gap-2 hover:opacity-80 transition-opacity">
+          <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
             <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
               <span className="text-primary-foreground font-bold text-sm">N</span>
             </div>
             <span className="font-heading font-bold text-lg text-foreground">NeighborMate</span>
-          </button>
+          </Link>
           <div className="flex items-center gap-2">
             <button
               onClick={() => setShowAbout(true)}

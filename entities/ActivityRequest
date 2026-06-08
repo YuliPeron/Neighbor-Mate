@@ -1,0 +1,111 @@
+{
+  "name": "ActivityRequest",
+  "type": "object",
+  "properties": {
+    "parent_email": {
+      "type": "string",
+      "description": "Email of the parent who posted"
+    },
+    "parent_name": {
+      "type": "string",
+      "description": "Parent display name"
+    },
+    "activity_type": {
+      "type": "string",
+      "enum": [
+        "sports",
+        "music",
+        "art",
+        "languages",
+        "movement",
+        "creative_play",
+        "other"
+      ],
+      "description": "Type of activity"
+    },
+    "custom_type": {
+      "type": "string",
+      "description": "Custom activity type if other"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of what's needed"
+    },
+    "kids_count": {
+      "type": "number",
+      "description": "Number of kids"
+    },
+    "age_range_min": {
+      "type": "number",
+      "description": "Minimum age"
+    },
+    "age_range_max": {
+      "type": "number",
+      "description": "Maximum age"
+    },
+    "preferred_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Preferred date"
+    },
+    "preferred_time": {
+      "type": "string",
+      "description": "Preferred time slot"
+    },
+    "location_type": {
+      "type": "string",
+      "enum": [
+        "my_house",
+        "backyard",
+        "near_shelter",
+        "public_space"
+      ],
+      "description": "Where the activity will take place"
+    },
+    "neighborhood": {
+      "type": "string",
+      "description": "Neighborhood"
+    },
+    "city": {
+      "type": "string",
+      "description": "City"
+    },
+    "urgency": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium",
+      "description": "How urgent is this request"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "applied",
+        "confirmed",
+        "done",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Current status"
+    },
+    "accepted_volunteer_email": {
+      "type": "string",
+      "description": "Email of the accepted volunteer"
+    },
+    "accepted_volunteer_name": {
+      "type": "string",
+      "description": "Name of the accepted volunteer"
+    }
+  },
+  "required": [
+    "parent_email",
+    "activity_type",
+    "kids_count",
+    "preferred_date",
+    "location_type"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Related activity request ID"
+    },
+    "reviewer_email": {
+      "type": "string",
+      "description": "Who wrote the review"
+    },
+    "reviewed_email": {
+      "type": "string",
+      "description": "Who is being reviewed"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Rating 1-5"
+    },
+    "comment": {
+      "type": "string",
+      "description": "Review text"
+    }
+  },
+  "required": [
+    "request_id",
+    "reviewer_email",
+    "reviewed_email",
+    "rating"
+  ]
+}

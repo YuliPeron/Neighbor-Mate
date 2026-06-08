@@ -1,0 +1,80 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user this profile belongs to"
+    },
+    "display_name": {
+      "type": "string",
+      "description": "Display name"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "parent",
+        "volunteer"
+      ],
+      "default": "parent",
+      "description": "Primary role"
+    },
+    "neighborhood": {
+      "type": "string",
+      "description": "Neighborhood or building"
+    },
+    "city": {
+      "type": "string",
+      "description": "City"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Short bio"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Profile photo URL"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills the volunteer can offer"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "kids_count": {
+      "type": "number",
+      "description": "Number of kids (for parents)"
+    },
+    "kids_ages": {
+      "type": "string",
+      "description": "Ages of kids"
+    },
+    "age": {
+      "type": "number",
+      "description": "Age of the volunteer"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "\u05d6\u05db\u05e8",
+        "\u05e0\u05e7\u05d1\u05d4",
+        "\u05d0\u05d7\u05e8"
+      ],
+      "description": "Gender of the volunteer"
+    },
+    "background": {
+      "type": "string",
+      "description": "Occupation / background of the volunteer (e.g. \u05e1\u05d8\u05d5\u05d3\u05e0\u05d8 \u05dc\u05d4\u05d5\u05e8\u05d0\u05d4, \u05de\u05d5\u05e8\u05d4 \u05d1\u05d7\u05d5\u05e4\u05e9\u05d4)"
+    }
+  },
+  "required": [
+    "user_email",
+    "display_name",
+    "role"
+  ]
+}

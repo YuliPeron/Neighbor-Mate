@@ -1,0 +1,36 @@
+{
+  "name": "Application",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "ID of the activity request"
+    },
+    "volunteer_email": {
+      "type": "string",
+      "description": "Volunteer email"
+    },
+    "volunteer_name": {
+      "type": "string",
+      "description": "Volunteer display name"
+    },
+    "message": {
+      "type": "string",
+      "description": "Short message from volunteer"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "applied",
+        "accepted",
+        "rejected"
+      ],
+      "default": "applied",
+      "description": "Application status"
+    }
+  },
+  "required": [
+    "request_id",
+    "volunteer_email"
+  ]
+}

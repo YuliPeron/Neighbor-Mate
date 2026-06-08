@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Rubik:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Rubik', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --background: 40 33% 98%;
+    --foreground: 220 20% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 14%;
+    --primary: 153 45% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 28 60% 92%;
+    --secondary-foreground: 28 50% 30%;
+    --muted: 40 20% 94%;
+    --muted-foreground: 220 10% 46%;
+    --accent: 16 65% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 153 45% 38%;
+    --chart-1: 153 45% 38%;
+    --chart-2: 16 65% 55%;
+    --chart-3: 28 60% 65%;
+    --chart-4: 200 55% 50%;
+    --chart-5: 280 45% 55%;
+    --radius: 0.75rem;
+    --sidebar-background: 40 33% 97%;
+    --sidebar-foreground: 220 20% 14%;
+    --sidebar-primary: 153 45% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 20% 94%;
+    --sidebar-accent-foreground: 220 20% 14%;
+    --sidebar-border: 220 13% 90%;
+    --sidebar-ring: 153 45% 38%;
+  }
+
+  .dark {
+    --background: 220 20% 8%;
+    --foreground: 40 20% 95%;
+    --card: 220 18% 12%;
+    --card-foreground: 40 20% 95%;
+    --popover: 220 18% 12%;
+    --popover-foreground: 40 20% 95%;
+    --primary: 153 45% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 28 30% 18%;
+    --secondary-foreground: 28 40% 85%;
+    --muted: 220 15% 16%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 16 65% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 153 45% 45%;
+    --chart-1: 153 45% 45%;
+    --chart-2: 16 65% 55%;
+    --chart-3: 28 50% 55%;
+    --chart-4: 200 55% 55%;
+    --chart-5: 280 45% 60%;
+    --sidebar-background: 220 18% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 153 45% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 16%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 153 45% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
